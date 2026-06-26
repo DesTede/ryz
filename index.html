@@ -137,6 +137,21 @@
       color: var(--muted);
       line-height: 1.5;
     }
+    .pillar-link {
+      text-decoration: none;
+      display: block;
+      width: 180px;
+    }
+
+    .pillar-link .pillar {
+      transition: border-color .2s, background .2s;
+      cursor: pointer;
+    }
+
+    .pillar-link:hover .pillar {
+      border-color: rgba(201,168,76,.6);
+      background: rgba(201,168,76,.08);
+    }
 
     /* ── CONTACT ── */
     .contact {
@@ -205,11 +220,13 @@
       <div class="pillar-label">משלוחים</div>
       <div class="pillar-desc">משלוח מקומי באותו יום</div>
     </div>
-    <div class="pillar">
-      <span class="pillar-icon">💬</span>
-      <div class="pillar-label">וואטסאפ</div>
-      <div class="pillar-desc">הזמנה דרך וואטסאפ — ללא אפליקציה</div>
-    </div>
+    <a href="https://wa.me/972527718199" target="_blank" rel="noopener noreferrer" class="pillar-link">
+      <div class="pillar">
+        <span class="pillar-icon">💬</span>
+        <div class="pillar-label">וואטסאפ</div>
+        <div class="pillar-desc">הזמנה דרך וואטסאפ — ללא אפליקציה</div>
+      </div>
+    </a>
   </div>
 </section>
 
